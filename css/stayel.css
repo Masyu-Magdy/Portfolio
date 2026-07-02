@@ -1,0 +1,556 @@
+body {
+  background-color: 
+  #fffbfb;
+}
+
+.Home {
+  background-image: url(../images/bg.jpg);
+  background-position: center;
+  background-size: cover;
+}
+.Home-1 {
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+.navbar ul {
+  font-size: 0.9rem;
+}
+.Home-text {
+  height: 50%;
+  padding-top: 5rem;
+}
+.social-icon{
+  padding-top: 5rem;
+}
+.Home h1 {
+  font-weight: 800;
+}
+.Home h2 {
+  font-size: 4rem;
+}
+.Home i {
+  color: white;
+}
+.Home-text span::after {
+  content: " | ";
+  font-weight: 400;
+  color: #f4f2f2;
+  animation: animation 5s infinite;
+}
+/* Larry Daniels */
+@keyframes animation {
+  0% {
+    content: "D |";
+  }
+  1% {
+    content: "De |";
+  }
+  2% {
+    content: "Des |";
+  }
+  3% {
+    content: "Desi |";
+  }
+  4% {
+    content: "Desig |";
+  }
+  5% {
+    content: "Design |";
+  }
+  6% {
+    content: "Designe |";
+  }
+  7% {
+    content: "Designer |";
+  }
+  15% {
+    content: "Designe |";
+  }
+  16% {
+    content: "Design |";
+  }
+  17% {
+    content: "Desig |";
+  }
+  18% {
+    content: "Desi |";
+  }
+  19% {
+    content: "Des |";
+  }
+  20% {
+    content: "De |";
+  }
+  22% {
+    content: "D |";
+  }
+  24% {
+    content: "|";
+  }
+  30% {
+    content: "D |";
+  }
+  32% {
+    content: "De |";
+  }
+  33% {
+    content: "Dev |";
+  }
+  34% {
+    content: "Deve |";
+  }
+  35% {
+    content: "Devel |";
+  }
+  36% {
+    content: "Develo |";
+  }
+  37% {
+    content: "Develop |";
+  }
+  38% {
+    content: "Develope |";
+  }
+  39% {
+    content: "Developer |";
+  }
+  44% {
+    content: "Develope |";
+  }
+  41% {
+    content: "Develop |";
+  }
+  43% {
+    content: "Develo |";
+  }
+  44% {
+    content: "Devel |";
+  }
+  46% {
+    content: "Deve |";
+  }
+  47% {
+    content: "Dev |";
+  }
+  48% {
+    content: "De |";
+  }
+  49% {
+    content: "D |";
+  }
+  50% {
+    content: " |";
+  }
+  56% {
+    content: "L |";
+  }
+  58% {
+    content: "La |";
+  }
+  59% {
+    content: "Laa |";
+  }
+  60% {
+    content: "Laar |";
+  }
+  62% {
+    content: "Laary |";
+  }
+  64% {
+    content: "Laary D |";
+  }
+  65% {
+    content: "Laary Da |";
+  }
+  67% {
+    content: "Laary Dan |";
+  }
+  68% {
+    content: "Laary Dani |";
+  }
+  69% {
+    content: "Laary Danie |";
+  }
+  70% {
+    content: "Laary Daniel |";
+  }
+  72% {
+    content: "Laary Daniels |";
+  }
+  76% {
+    content: "Laary Daniel |";
+  }
+  77% {
+    content: "Laary Danie |";
+  }
+  78% {
+    content: "Laary Dani |";
+  }
+  81% {
+    content: "Laary Dan |";
+  }
+  82% {
+    content: "Laary Da |";
+  }
+  83% {
+    content: "Laary D |";
+  }
+  84% {
+    content: "Laary |";
+  }
+  85% {
+    content: "Laar |";
+  }
+  87% {
+    content: "Laa |";
+  }
+  88% {
+    content: "La |";
+  }
+  90% {
+    content: "L |";
+  }
+  94% {
+    content: "|";
+  }
+}
+.Home a {
+  width: 2.1rem;
+  height: 2.1rem;
+  background-color: rgba(0, 0, 0, 0.7);
+  border-radius: 50%;
+  color: white;
+}
+.hero-img img {
+  width: 100%;
+}
+.button-1 {
+  border: 0.1rem solid #1c1c1c;
+  border-radius: 0.6rem;
+  background-color: #1c1c1c;
+  color: #f5f5f5;
+  transition-duration: .5s;
+}
+.button-2 {
+  border: 0.1rem solid #1c1c1c;
+  border-radius: 0.6rem;
+  transition-duration: .5s;
+}
+.button-1:hover {
+  background-color: #f5f5f5;
+  color: #1c1c1c;
+}
+.button-2:hover {
+  background-color: #1c1c1c;
+  color: #f5f5f5;
+}
+.about h3{
+  font-weight: 800;
+}
+.about p {
+  color: #748182;
+}
+.about span{
+  color: #748182;
+  font-size: .9rem;
+  letter-spacing: .15rem;
+}
+.about .hero-img{
+  position: relative;
+  padding-left: 30px;
+}
+.about .hero-img:after {
+  content: "";
+  width: 70%;
+  height: 70%;
+  position: absolute;
+  left: 0%;
+  bottom: -30px;
+  background-image: url(../images/dots.png);
+  background-repeat: repeat;
+  z-index: -1;
+}
+.services{
+  background-color: #F7F7F7;
+  margin-top: 6rem;
+}
+.services-header h2{
+  font-weight: 900;
+  font-size: 3rem;
+  position: relative;
+  z-index: 4;
+  display: inline-block;
+}
+.services-header h2::after{
+  content: "";
+  width: 100%;
+  height: 30px;
+  background-image: url(../images/dots.png);
+  background-repeat: repeat;
+  position: absolute;
+  bottom: -10%;
+  left: 0;
+  z-index: -1;
+}
+.card p{
+  color: #748182;
+}
+.service-ico {
+  background-color: #f4f4f4;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  transition-duration: .4s;
+}
+.card:hover .service-ico{
+  color: white;
+  background-color: #1c1c1c;
+}
+.inner img{
+  width: 100%;
+}
+
+.inner{
+  position: relative;
+}
+.portfolio .overlay {
+  flex-wrap: wrap;
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  right: 5px;
+  bottom: 5px;
+  background: rgba(255, 255, 255, 0.8);
+  opacity: 0;
+  transition: all 0.8s;
+  z-index: 2;
+}
+.portfolio .overlay:hover{
+  opacity: 1;
+}
+.overlay-ico i{
+  width: 2rem;
+  height: 2rem;
+  background-color: rgba(0, 0, 0, 0.9);
+  border-radius: 50%;
+  color: #f4f4f4;
+  padding-top: .5rem;
+  transition-duration: .3s;
+}
+.overlay-ico i:hover{
+  color: #1c1c1c;
+  background-color: rgba(255, 255, 255, 0.8);
+  border: .08rem solid #1c1c1c;
+}
+.overlay h4{
+  font-size: .9rem;
+  font-weight: 700;
+}
+.carousel-inner img{
+  width: 8%;
+}
+.Cilent,.team{
+  background-color: #f4f2f2;
+}
+.carousel-indicators [data-bs-target] {
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  text-indent: 0px;
+  overflow: hidden;
+  background-color: #869791;
+}
+.item i{
+  color: #343434;
+}
+.item h3{
+  color: #343434;
+  font-weight: 900;
+}
+.item p{
+  color: 
+  #748182;
+  font-weight: 700;
+}
+.img-area{
+  position: relative;
+}
+.social{
+  background-color: rgba(255, 255, 255, 0.95);
+  position: absolute;
+  text-align: center;
+  inset: 5px;
+  opacity: 0;
+  transition: 0.8s;
+}
+.inner-team:hover .social{
+  opacity: 1;
+}
+.list-inline{
+  height: 100%;
+}
+.inner-team img{
+  width: 100%;
+  transition-duration: .8s;
+}
+.social i{
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: rgba(0, 0, 0, 0.9);
+  border-radius: 50%;
+  color: #f4f4f4;
+  padding-top: .5rem;
+  transition-duration: .3s;
+}
+.social i:hover{
+  color: #1c1c1c;
+  background-color: #f4f4f4;
+  border: .1rem solid #1c1c1c;
+}
+.img-text{
+  background-color: #5b5b5b;
+  border-bottom-left-radius: .5rem;
+  border-bottom-right-radius: .5rem;
+}
+.img-area:hover img{
+  transform: scale(1.3);
+}
+.contact-text i{
+  width: 4rem;
+  height: 4rem;
+  background-color: rgba(0, 0, 0, 0.1);
+  border-radius: 50%;
+  color: #1c1c1c;
+  padding-top: 1.2rem;
+  transition-duration: .5s;
+}
+.contact-text i:hover{
+  color: #ffffff;
+  background-color: rgba(0, 0, 0, 0.8);
+}
+.form-group input,textarea{
+  width: 100%;
+  border: 0;
+  border-radius: .5rem;
+  padding: 10px;
+  background: #f4f4f4;
+}
+.buton{
+  background-color: #1c1c1c;
+  color: #f4f4f4;
+  width: 15%;
+  padding: 7px;
+  border-radius: .5rem;
+  border: 0;
+  transition-duration: .5s;
+}
+.buton:hover{
+  background-color: #f4f2f2;
+  color: #1c1c1c;
+  border: .06rem solid #1c1c1c;
+}
+footer{
+  background-color: #1c1c1c;
+  color: #748182;
+}
+.rate h6{
+  font-size: .8rem;
+}
+.rate-1 h6::after{
+  content: '95%';
+  padding-left: 79%;
+}
+.rate-2 h6::after{
+  content: '80%';
+  padding-left: 78%;
+}
+.rate-3 h6::after{
+  content: '90%';
+  padding-left: 77%;
+}
+
+.form-group input:focus-visible {
+  outline: 0px solid rgb(255, 255, 255);
+}
+.form-group textarea:focus-visible {
+  outline: 0px solid rgb(255, 255, 255);
+}
+.modal-body img{
+  width: 100%;
+}
+
+.navbar-brand a{
+  font-family: "Poppins", sans-serif;
+font-weight: 800;
+  font-style: normal;
+}
+.navbar a{
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+}
+.Home h1 , h2 , p{
+  font-family: "Montserrat", sans-serif;
+  font-style: normal;
+}
+.about span ,p,h6,button{
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+}
+.about h3{
+  font-family: "Montserrat", sans-serif;
+  font-style: normal;
+}
+.services-header h2 , .card-body h5{
+  font-family: "Montserrat", sans-serif;
+  font-style: normal;
+}
+.card-body p{
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  font-size: .9rem;
+}
+.portfolio ul{
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+}
+.portfolio h4{
+  font-family: "Montserrat", sans-serif;
+  font-style: normal;
+}
+.Cilent span{
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+}
+.Cilent p {
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  font-size: .95rem;
+}
+.Cilent h6{
+  font-family: "Montserrat", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+}
+.numbers p{
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  font-size: .95rem;
+}
+.team h4 , h5{
+  font-family: "Montserrat", sans-serif;
+  font-style: normal;
+}
+.Contact h6{
+  font-family: "Montserrat", sans-serif;
+  font-style: normal;
+}
+.Contact p , input{
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  font-size: .9rem;
+}
+footer p{
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+}
+/*  */
